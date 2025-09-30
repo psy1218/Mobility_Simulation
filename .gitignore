@@ -1,0 +1,11 @@
+# Simulink/MATLAB 캐시 & 생성물
+slprj/
+sfprj/
+codegen/
+work/
+*.slxc          # Simulink cache
+*.mex*          # 컴파일된 MEX
+*.asv           # 자동 저장본
+*.m~            # 백업
+*.autosave
+*.slprj
